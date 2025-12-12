@@ -1,0 +1,186 @@
+    1  ls -オプション パス
+    2   ls /
+    3  ls /usr
+    4  $ docker stop debian
+    5  exit
+    6  ls /
+    7   ls /usr
+    8  pwd
+    9  cd /root
+   10  pwd
+   11  cd /root
+   12   cd usr
+   13  cd /usr
+   14  cd usr
+   15  cd /usr
+   16  cd /home
+   17   mkdir test1
+   18  ls
+   19  cd /home
+   20  mkdir test2/test3
+   21  mkdir -p test2/test3
+   22  ls test2
+   23  ls
+   24  cd /home/test1 && ls
+   25  ls
+   26  cd /home
+   27  touch test1/index.php
+   28  ls test1
+   29  /home/test1 && ls
+   30  ls
+   31  cd test1
+   32  ls
+   33  cd /home/test1
+   34  cp index.php copy.php
+   35  ls
+   36  cd /home
+   37  cp -r test1 test4
+   38  ls
+   39  ls test4
+   40  cd /home
+   41  mv test4 test1_copy
+   42  ls
+   43  cd /home
+   44  mv test2/test3 test3
+   45  ls
+   46  ls
+   47  cd /home
+   48  ls test1
+   49  rm test1/copy.php
+   50  ls test1
+   51  cd /home
+   52  rm -r test3
+   53  ls
+   54  cd /home
+   55  rm test1_copy/*.php
+   56  ls test1_copy
+   57  ls
+   58  cd test1
+   59  ls
+   60  cd /home
+   61  echo '# Hello World' > README.md
+   62  cat README.md
+   63  echo '# Server Lesson' > README.md
+   64  cat README.md
+   65  cd /home
+   66   echo 'Linux Practice' >> README.md
+   67  echo '-----------------' >> README.md
+   68  cat README.md
+   69  apt update -y && apt install -y vim
+   70  cd /home
+   71  vi README.md
+   72  vi README.md
+   73  cd /root
+   74  mkdir server_lesson && cd server_lesson
+   75  apt update -y && apt install -y git
+   76  git version
+   77  git init
+   78  touch first.txt
+   79  ls
+   80  git log
+   81  mkdir -p linux_practice1/public
+   82  ls linux_practice1
+   83  cd pblic
+   84  cd /public
+   85  pwd
+   86  cd /linux_practice1
+   87  cd linux_practice1
+   88  ls
+   89  cd public
+   90  cd /server_lesson
+   91  touch index.php 
+   92  ls
+   93  cp index.php index_bk.php
+   94  ls
+   95  cd ../../
+   96  cd linux_practice1
+   97  cd ..
+   98  ls
+   99  cd linux_practice1
+  100  ls
+  101  cd public
+  102  ls
+  103  rm index_bk.php
+  104  ls
+  105  cd ../../
+  106  cp -r public index_bk.php
+  107  cp -r server_lesson/linux_practice1/public/index.php index_bk.php
+  108  cp server_lesson/linux_practice1/public/index.php index_bk.php
+  109  cp server_lesson/linux_practice1/public/index.php server_lesson/linux_practice1/public/index_bk.php
+  110  ls
+  111  cd linux_practice1/public
+  112  cp index.php index_bk.php
+  113  ls
+  114  cd linux_practice1
+  115  ..
+  116  cd ..
+  117  cp -r public tmp
+  118  ls
+  119  rm tmp/index_bk.php
+  120  cd tmp
+  121  ls
+  122  cd ../../
+  123  touch README.md
+  124  ls
+  125  vi README.md
+  126  apt update -y && apt install -y vim
+  127  vi README.md
+  128  vi README.md
+  129  git log
+  130  git status
+  131  git add .
+  132  git status
+  133  git commit -m "first commit"
+  134  git config --global user.email "skb.bunbun.14@gmail.com"
+  135  git config --global user.name "Yoneda-code"
+  136  git commit -m "first commit"
+  137  vi README.md
+  138  ls
+  139  mkdir -p linux_practice2/documents
+  140  ls linux_practice2
+  141  cd linux_practice2
+  142  touch documents/beyond01.md
+  143  ls documents
+  144  cd documents
+  145  touch {beyond02..beyond50}.md 
+  146  ls
+  147  rm {beyond02..beyond50}.md
+  148  ls
+  149  touch beyond {02..50}.md
+  150  ls
+  151  rm beyond01.md
+  152  rm beyond {02..50}.md
+  153  ls
+  154  ..
+  155  cd ..
+  156  touch documents/beyond{01..50}.md  
+  157  ls documents
+  158  mkdir trash
+  159  ls
+  160  cd /trash
+  161  cd trash
+  162  cd ../../
+  163  cd linux_practice2/trash
+  164  mv linux_practice2/documents beyond{20..40}.md
+  165  cd ..
+  166  mv documents/beyond{20..40}.md trash
+  167  ls
+  168  ls trash
+  169  touch .gitignore
+  170  cd ..
+  171  ls linux_practice2
+  172  ls  trash
+  173  ls linux_practice2/trash
+  174  ls
+  175  touch linux_practice2/.gitignore
+  176  ls linux_practice2
+  177  cd linux_practice2
+  178  ls
+  179  ls -a
+  180  cd ..
+  181  vi linux_practice/.gitignore
+  182  vi linux_practice2/.gitignore
+  183  cat .gitignore
+  184  cat linux_practice2/.gitignore
+  185  history 300
+  186  history 300 >~/server_lesson/linux_practice2/exec_command.log
